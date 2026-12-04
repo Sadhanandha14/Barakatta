@@ -1,0 +1,9 @@
+{
+  "name": "barakatta",
+  "version": "4.0.0",
+  "description": "Barakatta: a 7x7 board game played with seven two-coloured coins",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "build": "python3 build.py", "test": "node tests/test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
